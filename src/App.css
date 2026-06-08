@@ -1,0 +1,35 @@
+.cards{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.top-bar{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin: 30px 0;
+}
+
+.top-bar input{
+    width: 300px;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid gray;
+    font-size: 16px;
+}
+
+.top-bar button{
+    padding: 10px 20px;
+    border: 2px solid rgb(58, 55, 55);
+    border-radius: 5px;
+    background-color: #bd0004;
+    color: white;
+    cursor: pointer;
+}
+
+.top-bar button:hover {
+  background: #ec0505;
+}

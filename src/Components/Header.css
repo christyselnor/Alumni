@@ -1,0 +1,21 @@
+.head{
+  background: #bd0004;
+  min-height:5px;
+  display:flex;
+  justify-content:right;
+  align-items:center;
+  padding:15px 80px;
+  gap:40px;
+}
+
+.head button{
+    padding: 10px 20px;
+    border: 2px solid rgb(117, 113, 113);
+    border-radius: 5px;
+    background-color: rgb(189, 15, 15);
+    color: white;
+    cursor: pointer;
+}
+.head button:hover {
+  background: #ec0505;
+}  
